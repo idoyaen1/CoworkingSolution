@@ -1,0 +1,32 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "CoworkingApp", "CoworkingApp\CoworkingApp.pyproj", "{65BBABDD-1B01-4E57-9968-1AFCCE2344DC}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "CoworkingApp.Tests", "CoworkingApp.Tests\CoworkingApp.Tests.pyproj", "{7980E2DE-7C5F-4F30-B755-CB572625CB9E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Элементы решения", "Элементы решения", "{754FC069-D67B-A9D7-50A1-8D1CA196D8F1}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{65BBABDD-1B01-4E57-9968-1AFCCE2344DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65BBABDD-1B01-4E57-9968-1AFCCE2344DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7980E2DE-7C5F-4F30-B755-CB572625CB9E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7980E2DE-7C5F-4F30-B755-CB572625CB9E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {31E12FBA-861A-452A-B978-EAB287691F73}
+	EndGlobalSection
+EndGlobal
