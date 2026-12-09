@@ -6,7 +6,7 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import MagicMock
 # Автоматическое подключение папки основного приложения CoworkingApp
-APP_DIR = os.path.abspath(os.path.join(os.path.dirname(file), "..", "CoworkingApp"))
+APP_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "CoworkingApp"))
 if APP_DIR not in sys.path:
     sys.path.insert(0, APP_DIR)
 from services import (  # noqa: E402
@@ -127,5 +127,5 @@ def test_calculate_occupancy_stats(self) -> None:
     self.assertEqual(stats["total_bookings"], 1)
     self.assertEqual(stats["total_booked_hours"], 6.0)
     self.assertEqual(stats["overall_percent"], 25.0)
-if name == "main":
+if __name__ == "__main__":
     unittest.main()
